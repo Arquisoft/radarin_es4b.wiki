@@ -11,3 +11,5 @@ La aplicación móvil también está disponible para iOS, pero se necesita un Ma
 Una vez instalada la aplicación en su dispositivo, ábrala y le aparecerá el formulario de inicio de sesión. Para iniciar sesión en la aplicación móvil necesita añadir https://solid-node-client a sus aplicaciones de confianza. Puede obtener más información sobre como añadir aplicaciones de confianza en [este enlace](https://github.com/solid/userguide#manage-your-trusted-applications).
 
 Una vez haya iniciado sesión, será dirigido a la pantalla principal de la aplicación. Desde aquí puede activar la localización y configurar la máxima distancia para filtrar las notificaciones de amigos cercanos. En cualquier momento puede cerrar la aplicación, ya que se guardarán su sesión y sus ajustes, y se seguirá enviando su ubicación en caso de que lo haya activado.
+
+Para garantizar que la aplicación se ejecuta correctamente en segundo plano, el recomendable desactivar las opciones de ahorro de batería, si las hay, que afecten a Radarin.
