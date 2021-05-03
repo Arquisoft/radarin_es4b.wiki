@@ -19,4 +19,9 @@ Lista de actas:
 | 14 | 13/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-13-04-2021) |
 | 15 | 20/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-20-04-2021) |
 | 16 | 27/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-27-04-2021) |
+| 16 | 27/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-27-04-2021) |
+| 17 | 29/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-29-04-2021) |
+| 18 | 29/04/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-29-04-2021---2) |
+| 19 | 02/05/2021 | [Enlace al acta](https://github.com/Arquisoft/radarin_es4b/wiki/Acta-02-05-2021) |
+
 
