@@ -4,7 +4,7 @@ Diríjase a https://radarines4bwebapp.herokuapp.com/. Para ir a la pantalla de i
 Una vez haya iniciado sesión en la aplicación, puede navegar entre las distintas pantallas o cerrar sesión usando los enlaces de la barra de navegación.
 
 ## Aplicación móvil
-Para descargar un APK con la última versión, diríjase a https://github.com/Arquisoft/radarin_es4b/actions y seleccione la versión más reciente. En la siguiente pantalla puede descargar el APK en el apartado "Artifacts" que se encuentra al pie de la página.
+Para descargar un APK con la última versión, diríjase a https://github.com/Arquisoft/radarin_es4b/actions y seleccione la versión más reciente. En la siguiente pantalla puede descargar el APK en el apartado "Artifacts" que se encuentra al pie de la página. También se puede descargar el APK desde [este enlace](https://github.com/Arquisoft/radarin_es4b/releases/tag/v1.1).
 
 La aplicación móvil también está disponible para iOS, pero se necesita un Mac para compilarla. Si desea hacerlo, clone este repositorio y siga las instrucciones de [este enlace](https://reactnative.dev/docs/environment-setup).
 
